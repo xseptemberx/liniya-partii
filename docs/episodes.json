@@ -46,8 +46,8 @@
     "chapters_json": "chapters/ep001.json",
     "cover": "covers/ep001-a84bdfb5.jpg",
     "duration": 4693.5,
-    "audio_url": "https://github.com/xseptemberx/liniya-partii/releases/download/ep001/liniya-partii-001.mp3",
-    "audio_bytes": 75682526,
+    "audio_url": "https://podcast.september.red/audio/liniya-partii-001.mp3",
+    "audio_bytes": 56908114,
     "explicit": true
   }
 ]

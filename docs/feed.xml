@@ -6,7 +6,7 @@
 <atom:link href="https://podcast.september.red/feed.xml" rel="self" type="application/rss+xml"/>
 <language>ru</language>
 <description><![CDATA[Подкаст журнала «Сентябрь»]]></description>
-<lastBuildDate>Sat, 12 Dec 2026 12:35:59 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 23:02:37 +0000</lastBuildDate>
 <copyright>© 2026 Журнал «Сентябрь»</copyright>
 <itunes:author>Журнал «Сентябрь»</itunes:author>
 <itunes:subtitle>Подкаст журнала «Сентябрь»</itunes:subtitle>
@@ -43,7 +43,7 @@
 <content:encoded><![CDATA[<p>Первый выпуск подкаста журнала «Сентябрь». Владимир Метелкин, Виктория Мызникова и Дмитрий Райдер разбираются, почему демократы в Сенате США снова выбрали лидером Чака Шумера, что стоит за воинственной риторикой главы МИД Польши Радослава Сикорского и кто может сменить Антониу Гутерриша на посту генсека ООН.</p>
 <p>Также в выпуске: арест мурманского губернатора Андрея Чибиса, очередной провал коалиций радикальных левых с левоцентристами в Испании и давление на партию Die Linke в Германии. В рубрике «ПП» — задержание климатического активиста Андреаса Мальма в Париже и британский варгейм о том, что будет, если ослабнет атлантическое течение AMOC.</p>
 <p>Таймкоды:<br>0:00:00 Вступление<br>0:02:41 Демократы: Шумер, Джеффрис, Израиль и Иран<br>0:13:21 Польша: Сикорский разжигает<br>0:21:24 Выборы генсека ООН<br>0:25:54 Арест губернатора Чибиса в России<br>0:37:25 Провал левой коалиции в Испании<br>0:46:58 Германия: давление на Die Linke<br>1:03:24 ПП: задержание Андреаса Мальма<br>1:09:46 ПП: климатический варгейм и AMOC</p>]]></content:encoded>
-<enclosure url="https://github.com/xseptemberx/liniya-partii/releases/download/ep001/liniya-partii-001.mp3" length="75682526" type="audio/mpeg"/>
+<enclosure url="https://podcast.september.red/audio/liniya-partii-001.mp3" length="56908114" type="audio/mpeg"/>
 <itunes:duration>4693</itunes:duration>
 <itunes:explicit>true</itunes:explicit>
 <itunes:image href="https://podcast.september.red/covers/ep001-a84bdfb5.jpg"/>
