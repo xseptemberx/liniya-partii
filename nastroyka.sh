@@ -6,7 +6,9 @@ set -e
 cd "$(dirname "$0")"
 
 REPO=$(grep '^github_repo' podcast.conf | cut -d= -f2 | tr -d ' ')
-DOMAIN=$(grep '^site_url' podcast.conf | cut -d= -f2 | tr -d ' ' | sed 's#https\?://##; s#/.*##')
+SITE_URL=$(grep '^site_url' podcast.conf | cut -d= -f2 | tr -d ' ')
+DOMAIN=${SITE_URL#*://}
+DOMAIN=${DOMAIN%%/*}
 OWNER=${REPO%%/*}
 
 if [ "$1" = "https" ]; then
