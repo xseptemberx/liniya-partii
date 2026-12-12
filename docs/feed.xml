@@ -5,12 +5,12 @@
 <link>https://podcast.september.red/</link>
 <atom:link href="https://podcast.september.red/feed.xml" rel="self" type="application/rss+xml"/>
 <language>ru</language>
-<description><![CDATA[Подкаст журнала «Сентябрь»: строгая фактическая вводная по теме, а потом свободный разговор о политэкономии и кризисах.]]></description>
-<lastBuildDate>Sat, 12 Dec 2026 12:24:18 +0000</lastBuildDate>
+<description><![CDATA[Подкаст журнала «Сентябрь»]]></description>
+<lastBuildDate>Sat, 12 Dec 2026 12:31:03 +0000</lastBuildDate>
 <copyright>© 2026 Журнал «Сентябрь»</copyright>
 <itunes:author>Журнал «Сентябрь»</itunes:author>
 <itunes:subtitle>Подкаст журнала «Сентябрь»</itunes:subtitle>
-<itunes:summary><![CDATA[Подкаст журнала «Сентябрь»: строгая фактическая вводная по теме, а потом свободный разговор о политэкономии и кризисах.]]></itunes:summary>
+<itunes:summary><![CDATA[Подкаст журнала «Сентябрь»]]></itunes:summary>
 <itunes:owner><itunes:name>Журнал «Сентябрь»</itunes:name><itunes:email>september.mag@proton.me</itunes:email></itunes:owner>
 <itunes:image href="https://podcast.september.red/cover.jpg"/>
 <image><url>https://podcast.september.red/cover.jpg</url><title>Линия партии</title><link>https://podcast.september.red/</link></image>
