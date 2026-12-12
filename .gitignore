@@ -1,0 +1,4 @@
+.env
+dry-run/
+__pycache__/
+.DS_Store

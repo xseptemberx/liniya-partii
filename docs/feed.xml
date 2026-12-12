@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:psc="http://podlove.org/simple-chapters">
+<channel>
+<title>Линия партии</title>
+<link>https://podcast.september.red/</link>
+<atom:link href="https://podcast.september.red/feed.xml" rel="self" type="application/rss+xml"/>
+<language>ru</language>
+<description><![CDATA[Подкаст журнала «Сентябрь»: строгая фактическая вводная по теме, а потом свободный разговор о политэкономии и кризисах.]]></description>
+<lastBuildDate>Sat, 12 Dec 2026 11:11:12 +0000</lastBuildDate>
+<copyright>© 2026 Журнал «Сентябрь»</copyright>
+<itunes:author>Журнал «Сентябрь»</itunes:author>
+<itunes:subtitle>Подкаст журнала «Сентябрь»</itunes:subtitle>
+<itunes:summary><![CDATA[Подкаст журнала «Сентябрь»: строгая фактическая вводная по теме, а потом свободный разговор о политэкономии и кризисах.]]></itunes:summary>
+<itunes:owner><itunes:name>Журнал «Сентябрь»</itunes:name><itunes:email>september.mag@proton.me</itunes:email></itunes:owner>
+<itunes:image href="https://podcast.september.red/cover.jpg"/>
+<image><url>https://podcast.september.red/cover.jpg</url><title>Линия партии</title><link>https://podcast.september.red/</link></image>
+<itunes:category text="News"><itunes:category text="Politics"/></itunes:category>
+<itunes:explicit>true</itunes:explicit>
+<itunes:type>episodic</itunes:type>
+<podcast:guid>c06583e1-6530-598e-9afc-e6c50a18b110</podcast:guid>
+</channel>
+</rss>

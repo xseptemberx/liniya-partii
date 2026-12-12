@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Линия партии</title>
+<link rel="alternate" type="application/rss+xml" title="Линия партии" href="feed.xml">
+<style>
+body{font:17px/1.5 Georgia,serif;max-width:760px;margin:40px auto;padding:0 20px;color:#111;background:#fff}
+header{display:flex;gap:20px;align-items:center;margin-bottom:40px}header img{width:140px;height:140px}
+h1{margin:0;font-size:32px}nav a{margin-right:14px}
+article{display:flex;gap:20px;border-top:1px solid #ddd;padding:24px 0}article img{width:120px;height:120px;flex:none}
+h2{margin:0 0 4px;font-size:21px}time{color:#777;font-size:14px}audio{width:100%;margin:10px 0}
+.ch{font-size:15px;padding-left:20px}.ch a{font-family:monospace}
+@media(max-width:560px){article{flex-direction:column}}
+</style></head><body>
+<header><img src="cover.jpg" alt=""><div><h1>Линия партии</h1><p>Подкаст журнала «Сентябрь»: строгая фактическая вводная по теме, а потом свободный разговор о политэкономии и кризисах.</p><nav><a href="https://podcast.september.red/feed.xml">RSS</a></nav></div></header>
+
+<script>
+document.querySelectorAll('.ch a').forEach(function(a){a.onclick=function(e){e.preventDefault();
+var au=a.closest('article').querySelector('audio');au.currentTime=+a.dataset.t;au.play();};});
+</script>
+</body></html>
